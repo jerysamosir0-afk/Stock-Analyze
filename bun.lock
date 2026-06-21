@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Production
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
+
+# Misc
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel
+.vercel
+
+# Database files (not used in this app, but in case)
+*.db
+db/
+
+# Sandbox/dev artifacts
+tool-results/
+dev.log
+dev.pid
+.zscripts/
+upload/
+examples/
+mini-services/
+Caddyfile
+skills/
+
+# OS
+Thumbs.db
